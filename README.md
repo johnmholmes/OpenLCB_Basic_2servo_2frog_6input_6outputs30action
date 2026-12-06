@@ -1,5 +1,6 @@
 # LCC_Basic_2servo_2frog_6input_6outputs30action
 
+## Do not use version 4 of the ESP32 board manager it will cause the sketch to fail under Can Bus
 
 **Disclaimer and Limitation of Liability**
 
